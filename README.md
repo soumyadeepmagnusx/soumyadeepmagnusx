@@ -1,7 +1,12 @@
+<!-- 🌊 ANIMATED HERO BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B46,100:00F0FF&height=160&section=header&text=Soumyadeep%20G.&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20AI%20Engineer%20%E2%80%A2%20Spatiotemporal%20ML%20%26%20Autonomous%20Agents&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+</div>
+
 <div align="center">
 
-  <!-- ✨ MONOSPACE HEADER -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=520&lines=Applied+AI+Engineer+%E2%99%9F%EF%B8%8F;Spatiotemporal+ML+%26+Agents+%E2%9C%A8" alt="Header" />
+  <!-- ✨ DYNAMIC TYPING SUBTITLE -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=Building+Spatiotemporal+Deep+Learning+Systems+%F0%9F%8C%8A;Engineering+Autonomous+LLM+%26+SQL+Security+Agents+%F0%9F%9B%A1%EF%B8%8F;Thinking+10+Moves+Ahead+in+Python+%26+PyTorch+%E2%99%9F%EF%B8%8F" alt="Typing SVG" />
 
   <br/>
 
@@ -10,16 +15,17 @@
 
   <br/><br/>
 
-  <!-- 🔘 3 CENTERED BUTTONS -->
+  <!-- 🔘 SOCIAL & STATUS BADGES -->
   <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" />
   </a>
   <a href="https://github.com/soumyadeepmagnusx">
-    <img src="https://img.shields.io/badge/GITHUB-FFD43B?style=for-the-badge&logo=github&logoColor=black" />
+    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFD43B" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com/in/your-profile">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=soumyadeepmagnusx&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -27,43 +33,16 @@
 
 ---
 
-### ♟️ About Me
+### ♟️ System Profile
 
 ```yaml
-name: Soumyadeep G. (@soumyadeepmagnusx)
-role: Applied AI Engineer • Spatiotemporal ML & Autonomous Agents
-location: Kolkata, West Bengal
+engineer: Soumyadeep G. (@soumyadeepmagnusx)
+focus: Applied AI • Spatiotemporal Deep Learning • Autonomous Agents
+base: Kolkata, India 🇮🇳
 
-currently_building:
-  - Spatiotemporal Deep Learning (2D Flood & Radar Modeling)
-  - Autonomous LLM Security & SQL Auditing Agents
-  - High-Throughput Python & FastAPI Backends
+active_missions:
+  - 🌧️ Spatiotemporal ML (2D Hydrodynamic Flood & Radar Modeling)
+  - 🛡️ Autonomous LLM Security & SQL Auditing Agents
+  - ⚡ High-Throughput Python & FastAPI Inference Backends
 
-flagship_systems:
-  - RAINSHIELD-AI v6.0 (Ministry of Earth Sciences - SIH26071)
-  - GemmaSentinel 2.0 (Google Gemma • Groq LPU • Oracle SQL)
-```
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,docker,mongodb,postgres,git,githubactions,linux,vscode&perline=11" />
-</div>
-
----
-
-### 🏆 Featured Projects
-
-* 🌊 **[RAINSHIELD-AI v6.0](https://github.com/soumyadeepmagnusx/rainshield-ai-sih26071)** — Spatiotemporal rainfall early-warning & 2D hydrodynamic flood inundation command center (SIH26071, Ministry of Earth Sciences).
-* 🛡️ **[GemmaSentinel 2.0](https://github.com/soumyadeepmagnusx/gemmasentinel2.O)** — Voice-enabled autonomous security & Oracle SQL tuning copilot powered by Google Gemma, Groq LPU, ElevenLabs, and MongoDB Atlas.
-
----
-
-### 📊 GitHub Telemetry
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soumyadeepmagnusx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=FFD43B" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=soumyadeepmagnusx&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=FFD43B&currStreakLabel=00F0FF" width="49%" />
-</div>
+philosophy: "Calculate deeply, ship cleanly, iterate fast."
