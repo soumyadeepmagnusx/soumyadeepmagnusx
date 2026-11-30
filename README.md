@@ -1,48 +1,55 @@
-<!-- 🌊 ANIMATED HERO BANNER -->
+<!-- 🌌 MASSIVE ANIMATED HERO BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B46,100:00F0FF&height=160&section=header&text=Soumyadeep%20G.&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20AI%20Engineer%20%E2%80%A2%20Spatiotemporal%20ML%20%26%20Autonomous%20Agents&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080F,35:002B36,70:008B9E,100:00F0FF&height=220&section=header&text=SOUMYADEEP%20G.&fontSize=58&fontColor=FFFFFF&fontAlignY=35&desc=APPLIED%20AI%20ENGINEER%20%E2%9A%A1%20SPATIOTEMPORAL%20ML%20%E2%80%A2%20AUTONOMOUS%20AGENTS&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 </div>
 
 <div align="center">
 
-  <!-- ✨ DYNAMIC TYPING SUBTITLE -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=Building+Spatiotemporal+Deep+Learning+Systems+%F0%9F%8C%8A;Engineering+Autonomous+LLM+%26+SQL+Security+Agents+%F0%9F%9B%A1%EF%B8%8F;Thinking+10+Moves+Ahead+in+Python+%26+PyTorch+%E2%99%9F%EF%B8%8F" alt="Typing SVG" />
+  <!-- ⚡ HIGH-IMPACT TYPING TERMINAL -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=00F0FF&center=true&vCenter=true&width=760&height=55&lines=%E2%99%9F%EF%B8%8F+Grandmaster+Mindset+Applied+to+Production+AI+Systems;%F0%9F%8C%8A+Architecting+2D+Hydrodynamic+Flood+%26+Radar+Deep+Learning;%F0%9F%9B%A1%EF%B8%8F+Engineering+Autonomous+LLM+Security+%26+SQL+Auditing+Agents;%E2%9A%A1+Building+High-Throughput+Python+%26+FastAPI+Inference+Engines" alt="Typing SVG" />
 
   <br/>
 
-  <!-- ♟️ MAGNUS CARLSEN GIF -->
-  <img src="https://github.com/soumyadeepmagnusx/soumyadeepmagnusx/blob/main/magnus.gif.gif?raw=true" width="420" alt="Magnus Carlsen" />
+  <!-- ♟️ HERO VISUAL: MAGNUS CARLSEN -->
+  <img src="https://github.com/soumyadeepmagnusx/soumyadeepmagnusx/blob/main/magnus.gif.gif?raw=true" width="520" alt="Magnus Carlsen" />
 
   <br/><br/>
 
-  <!-- 🔘 SOCIAL & STATUS BADGES -->
+  <!-- 🔘 COMMAND BAR: SOCIALS & LIVE TELEMETRY -->
   <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=0D1117" height="32" />
   </a>
   <a href="https://github.com/soumyadeepmagnusx">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFD43B" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFD43B&labelColor=0D1117" height="32" />
   </a>
   <a href="https://linkedin.com/in/your-profile">
-    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0D1117" height="32" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=soumyadeepmagnusx&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=soumyadeepmagnusx&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" height="32" />
+  <img src="https://img.shields.io/github/followers/soumyadeepmagnusx?label=FOLLOWERS&style=for-the-badge&color=FFD43B&labelColor=0D1117" height="32" />
 
 </div>
 
 <br/>
 
----
+<!-- 🌈 NEON DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### ♟️ System Profile
+## ♟️ `01 // SYSTEM_IDENTITY`
 
 ```yaml
-engineer: Soumyadeep G. (@soumyadeepmagnusx)
-focus: Applied AI • Spatiotemporal Deep Learning • Autonomous Agents
-base: Kolkata, India 🇮🇳
+┌─────────────────────────────────────────────────────────────────────────┐
+│  SOUMYADEEP G. (@soumyadeepmagnusx)  ::  APPLIED AI & SYSTEMS ENGINEER  │
+└─────────────────────────────────────────────────────────────────────────┘
 
-active_missions:
-  - 🌧️ Spatiotemporal ML (2D Hydrodynamic Flood & Radar Modeling)
-  - 🛡️ Autonomous LLM Security & SQL Auditing Agents
-  - ⚡ High-Throughput Python & FastAPI Inference Backends
+location:        Kolkata, West Bengal, India 🇮🇳
+specialization:  Spatiotemporal Deep Learning • Autonomous LLM Agents
+architecture:    High-Throughput Python • FastAPI • Distributed Inference
 
-philosophy: "Calculate deeply, ship cleanly, iterate fast."
+active_directives:
+  [01] 🌧️  2D Hydrodynamic Flood & Radar Modeling (Earth Sciences AI)
+  [02] 🛡️  Autonomous LLM Security & Enterprise SQL Auditing Agents
+  [03] ⚡  Low-Latency Inference Pipelines (PyTorch • Groq LPU • Docker)
+
+operating_principle:
+  > "Calculate 10 moves deep. Ship systems that don't break under pressure."
